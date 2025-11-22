@@ -1,0 +1,117 @@
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background: #f7f2ff;
+    margin: 0;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+}
+
+#titlu-principal {
+    padding: 14px 24px;
+    border-radius: 14px;
+    background-color: #d8bfff;
+    border: 2px solid #bfa0ff;
+    color: #4a1f8c;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin: 0 auto 25px auto;
+}
+
+.tabel-eveniment {
+    width: 70%;
+    margin: 0 auto;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 2px solid #a084d4;
+}
+
+.tabel-eveniment th {
+    background-color: #a084d4;
+    color: #f3e6ff;
+    font-weight: bold;
+    font-size: 16px;
+    padding: 12px;
+}
+
+.tabel-eveniment td {
+    padding: 12px;
+    text-align: center;
+    font-size: 14px;
+    border-bottom: 1px solid #e5dbff;
+    color: #5e3a9b;
+}
+
+.tabel-eveniment tr:nth-child(3) td {
+    background-color: #e6d9ff;
+}
+
+.tabel-eveniment tr:nth-child(4) td {
+    background-color: #f0e6ff;
+    font-weight: bold;
+    color: #4a1f8c;
+}
+
+.tabel-eveniment tr:nth-child(even):not(:last-child) td {
+    background-color: #f9f5ff;
+}
+
+#formular-rezervare {
+    width: 280px;
+    margin: 30px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    border: 2px solid #a084d4;
+}
+
+.input-text {
+    width: 100%;
+    padding: 7px;
+    border: 1px solid #bfa0ff;
+    border-radius: 5px;
+    font-size: 14px;
+    margin-bottom: 15px;
+    background-color: #faf4ff;
+}
+
+.input-text:focus {
+    outline: none;
+    border-color: #a084d4;
+}
+
+#formular-rezervare label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #4a1f8c;
+    margin-bottom: 5px;
+}
+
+#formular-rezervare button {
+    width: 100%;
+    padding: 9px;
+    background-color: #a084d4;
+    border: none;
+    border-radius: 6px;
+    color: #f3e6ff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#formular-rezervare button:hover {
+    background-color: #9070c1;
+    transform: scale(1.03);
+}
+
+
+
+
