@@ -21,15 +21,21 @@ header {
     margin: 0 auto 25px auto;
 }
 
+
 .tabel-eveniment {
     width: 70%;
     margin: 0 auto;
-    border-collapse: separate;
-    border-spacing: 0;
+    border-collapse: collapse;
     background: white;
     border-radius: 12px;
     overflow: hidden;
-    border: 2px solid #a084d4;
+    border: 2px solid #5d478d;
+}
+
+
+.tabel-eveniment th,
+.tabel-eveniment td {
+    border: 1px solid #d7c9ff;
 }
 
 .tabel-eveniment th {
@@ -44,7 +50,6 @@ header {
     padding: 12px;
     text-align: center;
     font-size: 14px;
-    border-bottom: 1px solid #e5dbff;
     color: #5e3a9b;
 }
 
@@ -61,6 +66,8 @@ header {
 .tabel-eveniment tr:nth-child(even):not(:last-child) td {
     background-color: #f9f5ff;
 }
+
+
 
 #formular-rezervare {
     width: 280px;
